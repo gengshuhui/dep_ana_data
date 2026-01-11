@@ -1,0 +1,36 @@
+# Build directories
+build/
+out/
+
+# Binary files
+*.o
+*.so
+*.a
+*.dylib
+*.dll
+*.exe
+
+# Executables
+prog_p1
+prog_p2
+prog_p3
+prog_p4
+prog_p5
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
